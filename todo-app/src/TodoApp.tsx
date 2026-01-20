@@ -152,7 +152,7 @@ export default function TodoApp() {
               {todo.category && todo.category.length > 0 && (
                 <Flex gap="0.5rem" wrap="wrap">
                   {todo.category.map((cat, index) => (
-                    <Badge key={index} variation="outline" size="small">
+                    <Badge key={index} size="small">
                       {cat}
                     </Badge>
                   ))}
@@ -164,7 +164,6 @@ export default function TodoApp() {
               <Flex gap="0.5rem" wrap="wrap">
                 <Button
                   size="small"
-                  variation="outline"
                   onClick={() => updateTodoStatus(todo.id, 'pending')}
                   isDisabled={todo.status === 'pending'}
                 >
@@ -172,7 +171,6 @@ export default function TodoApp() {
                 </Button>
                 <Button
                   size="small"
-                  variation="outline"
                   onClick={() => updateTodoStatus(todo.id, 'in_progress')}
                   isDisabled={todo.status === 'in_progress'}
                 >
@@ -180,7 +178,6 @@ export default function TodoApp() {
                 </Button>
                 <Button
                   size="small"
-                  variation="outline"
                   onClick={() => updateTodoStatus(todo.id, 'completed')}
                   isDisabled={todo.status === 'completed'}
                 >

@@ -16,7 +16,7 @@ export default function Sidebar() {
       as="aside"
       width="250px"
       backgroundColor="var(--amplify-colors-background-secondary)"
-      borderRight="1px solid var(--amplify-colors-border-primary)"
+      style={{ borderRight: '1px solid var(--amplify-colors-border-primary)' }}
       padding="1rem 0"
     >
       <Flex direction="column" gap="0.5rem">

@@ -11,7 +11,7 @@ export default function Header({ user, signOut }: HeaderProps) {
       as="header"
       backgroundColor="var(--amplify-colors-brand-primary-80)"
       padding="1rem 1.5rem"
-      borderBottom="1px solid var(--amplify-colors-border-primary)"
+      style={{ borderBottom: '1px solid var(--amplify-colors-border-primary)' }}
     >
       <Flex justifyContent="space-between" alignItems="center">
         <Heading level={4} color="white" margin="0">
